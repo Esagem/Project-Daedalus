@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic
+aiosqlite
+python-multipart
+openpyxl
+python-docx
+reportlab
+scipy
+numpy
